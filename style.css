@@ -1,0 +1,73 @@
+#parent_box {
+    border: 2px solid;
+    width: 50%;
+    height: 90vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 2fr 2fr 1fr;
+    grid-template-areas:
+        "css_grid css_grid css_grid"
+        "header header header"
+        "side_bar section1 section1 "
+        "side_bar section2 section3"
+        "footer footer footer";
+    column-gap: 5px;
+    row-gap: 5px;
+    padding: 20px;
+    background-color: aqua;
+    margin: 50px auto;
+
+
+}
+
+#header,
+#section1,
+#section2,
+#section3,
+#side_bar,
+#footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(219, 125, 125);
+
+}
+
+#css_grid {
+    grid-area: css_grid;
+    background-color: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#header {
+    grid-area: header;
+    border: 2px solid;
+
+}
+
+#section1 {
+    grid-area: section1;
+    border: 2px solid;
+}
+
+#section2 {
+    grid-area: section2;
+    border: 2px solid;
+}
+
+#section3 {
+    grid-area: section3;
+    border: 2px solid;
+}
+
+#side_bar {
+    grid-area: side_bar;
+    border: 2px solid;
+}
+
+#footer {
+    grid-area: footer;
+    border: 2px solid;
+}
